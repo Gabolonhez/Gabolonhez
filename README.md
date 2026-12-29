@@ -3,7 +3,7 @@
   <div align="center">
   <h1 align="center">Gabriel Bolonhez Felipe</h1>
     <a href="https://git.io/typing-svg">
-      <img src="https://readme-typing-svg.herokuapp.com/?font=Fira+Code&color=1F6FEB&size=24&center=true&vCenter=true&width=900&lines=Hey%2C+I%27m+Gabriel+Bolonhez%21;Full-Stack+%26+Engineer;Building+and+scaling+apps%21+%F0%9F%9A%80" alt="Typing SVG" />
+      <img src="https://readme-typing-svg.herokuapp.com/?font=Fira+Code&color=1F6FEB&size=24&center=true&vCenter=true&width=900&lines=Hey%2C+I%27m+Gabriel+Bolonhez%21;Full-Stack+%26+AI+Engineer;Building+and+scaling+apps%21+%F0%9F%9A%80" alt="Typing SVG" />
     </a>
   </div>
 
@@ -24,7 +24,7 @@
   <!-- Intro Section -->
   <div align="center">
     <p>
-      <strong>Full-Stack Engineer</strong> focused on building modern, robust, and high-impact digital solutions. 
+      <strong>Full-Stack AI Engineer</strong> focused on building modern, robust, and high-impact digital solutions. 
       I lead the architecture, development, and scaling of digital ecosystems (mobile apps, integrated web platforms, and dashboards) 
       with over <strong>500K total downloads</strong> and <strong>4.8/4.9-star average ratings</strong> across app stores, with thousands of active users.
     </p>
@@ -65,7 +65,7 @@
   <!-- Intro Section -->
   <div align="center">
     <p>
-      <strong>Desenvolvedor Full-Stack </strong> focado em construir soluções digitais modernas, robustas e de alto impacto. 
+      <strong>Engenheiro Full-Stack </strong> focado em construir soluções digitais modernas, robustas e de alto impacto. 
       Lidero a arquitetura, desenvolvimento e escala de ecossistemas (aplicativos móveis, plataformas web e sites) 
       com mais de <strong>500 mil downloads</strong> e notas <strong>4.8/4.9 estrelas</strong> nas lojas de aplicativos, com milhares de usuários ativos.
     </p>
